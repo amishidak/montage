@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Амина Шидакова, монтаж видео</title>
+<meta name="claude:search" content="Portfolio of video editor Amina Shidakova. A one-page site with a showreel on an editing timeline, 14 vertical reels that open in a player with sound, a list of services and contacts. Off-white and navy with an orange accent. In Russian, English and Turkish. Video editing portfolio, showreel, Reels editor, AI video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#F5F3EE;--ink:#14213D;--muted:#586075;--line:#DAD6CC;--accent:#E4572E;--pale:#B9C1D3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Inter,system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}a{color:inherit}img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.band{padding:clamp(56px,8vw,104px) max(5vw,20px)}
+.in{max-width:1240px;margin:0 auto}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
+.lead{margin-top:16px;max-width:56ch;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:600}
+.btn.full{background:var(--ink);color:var(--paper)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
+header .in{display:flex;align-items:center;gap:24px;height:64px}
+.logo{font-weight:600;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:24px;font-size:15px}nav a{text-decoration:none;color:var(--muted);padding:10px 0}nav a:hover{color:var(--ink)}
+.langs{display:flex}.langs button{border:0;background:none;min-width:44px;height:44px;font-size:14px;font-weight:600;color:var(--muted)}
+.langs button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -3px var(--accent)}
+@media(max-width:760px){nav{display:none}}
+</style>
+<header><div class="in">
+  <a class="logo" href="#top" data-t="name">Амина Шидакова</a>
+  <nav><a href="#ai" data-t="nAi">ИИ-видео</a><a href="#reels" data-t="nReels">Reels</a><a href="#services" data-t="nServ">Услуги</a><a href="#contact" data-t="nCont">Контакты</a></nav>
+  <div class="langs" role="group" aria-label="Language"><button id="l-ru" data-l="ru">RU</button><button id="l-en" data-l="en">EN</button><button id="l-tr" data-l="tr">TR</button></div>
+</div></header>
+
+<main id="top">
+<style>
+.hero{padding:clamp(28px,4vw,52px) max(5vw,20px) 0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px clamp(24px,6vw,90px);align-items:center}
+h1{font-size:clamp(42px,11vw,140px);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.hero p{margin-top:24px;font-size:clamp(18px,1.9vw,23px);line-height:1.45;max-width:31ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.mon{position:relative;height:min(58vh,540px);min-height:360px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--ink)}
+.mon video{width:100%;height:100%;object-fit:cover}
+#play{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--paper);display:grid;place-items:center}
+#play svg{width:18px;height:18px;fill:var(--ink)}
+.tl{margin-top:clamp(28px,4vw,48px);background:var(--ink);color:var(--paper);padding:20px 0 26px}
+.tl p{padding:0 max(5vw,20px);font-size:15px;min-height:24px}
+.track{position:relative;display:flex;gap:3px;margin-top:14px}
+.track button{flex:1;height:clamp(64px,8vw,104px);padding:0;border:0;border-radius:6px;background:center/cover;opacity:.5;transition:opacity .2s}
+.track button.on,.track button:hover{opacity:1}
+#head{position:absolute;top:-10px;bottom:-10px;left:0;width:3px;background:var(--accent);pointer-events:none}
+#head::before{content:"";position:absolute;top:-3px;left:-5px;width:13px;height:11px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 50%,50% 100%,0 50%)}
+@media(max-width:620px){.hero .in{grid-template-columns:1fr}.mon{height:auto;min-height:0;width:min(62vw,260px);margin:0 auto}}
+</style>
+<section>
+  <div class="hero"><div class="in">
+    <div>
+      <h1 data-t="name">Амина Шидакова</h1>
+      <p data-t="hero">Монтирую Reels для врачей и косметологов. Делаю ИИ-видео для брендов.</p>
+      <div class="btns"><a class="btn full" href="#ai" data-t="bWork">Смотреть работы</a><a class="btn" href="https://t.me/amishidak" target="_blank" rel="noopener" data-t="bTg">Написать в Telegram</a></div>
+    </div>
+    <div class="mon"><video id="reel" src="v/reel.mp4" poster="p/implant.jpg" muted loop playsinline preload="auto"></video><button id="play" aria-label="Play / pause"><svg viewBox="0 0 18 18"><path id="ico" d="M4 2l12 7-12 7z"/></svg></button></div>
+  </div></div>
+  <div class="tl"><p id="now"></p><div class="track" id="track"></div></div>
+</section>
+
+<style>
+.grid{display:grid;gap:36px 20px;margin-top:40px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{display:flex;flex-direction:column;justify-content:flex-start;width:100%;padding:0;border:0;background:none;text-align:left}
+.pic{position:relative;width:100%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--ink)}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover img{transform:scale(1.03)}
+.pic span{position:absolute;left:10px;bottom:10px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.card h3{margin-top:14px;font-size:19px;line-height:1.25;font-weight:600;letter-spacing:-.015em}
+.card p{margin-top:6px;font-size:15px;line-height:1.45;color:var(--muted)}
+.dark{background:var(--ink);color:var(--paper)}.dark .lead,.dark .card p{color:var(--pale)}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{gap:28px 14px}.card h3{font-size:16px}.card p{font-size:14px}}
+</style>
+<section class="band" id="ai"><div class="in">
+  <h2 data-t="aiH">ИИ-видео</h2>
+  <p class="lead" data-t="aiP">Показываю то, что не снять камерой: как капля проходит в кожу, как кость прирастает к импланту. Нажмите на ролик, он откроется со звуком.</p>
+  <div class="grid g3" id="gAi"></div>
+</div></section>
+<section class="band dark" id="reels"><div class="in">
+  <h2 data-t="reH">Reels для врачей и экспертов</h2>
+  <p class="lead" data-t="reP">Стоматология SmileWay и косметолог Диля. Говорящая голова, интервью, рейтинги и съёмка за кадром.</p>
+  <div class="grid g4" id="gRe"></div>
+</div></section>
+
+<style>
+.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin-top:36px}
+.serv div{border-top:1px solid var(--ink);padding:22px 0 34px}
+.serv h3{font-size:22px;letter-spacing:-.02em;line-height:1.2}.serv p{margin-top:8px;color:var(--muted);max-width:46ch}
+.about{border-top:1px solid var(--line)}
+.about .in{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,5vw,72px)}
+.about p{font-size:19px;max-width:48ch}.about p+p{margin-top:16px}
+@media(max-width:700px){.serv,.about .in{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="in">
+  <h2 data-t="seH">Что я делаю</h2>
+  <div class="serv">
+    <div><h3 data-t="s1h">Монтаж Reels</h3><p data-t="s1p">Нарезка без пауз и резких склеек, субтитры по словам, звук, цвет.</p></div>
+    <div><h3 data-t="s2h">ИИ-видео</h3><p data-t="s2p">Ролик с нуля: идея, генерация кадров, анимация и монтаж. Съёмка не нужна.</p></div>
+    <div><h3 data-t="s3h">Графика в кадре</h3><p data-t="s3p">Карточки с ценами, рейтинги, схемы, фото товаров. Появляются на нужном слове.</p></div>
+    <div><h3 data-t="s4h">Сценарии и контент-план</h3><p data-t="s4p">Темы, первые фразы и тексты для съёмки, если снимать пока нечего.</p></div>
+  </div>
+</div></section>
+<section class="band about"><div class="in">
+  <h2 data-t="abH">Обо мне</h2>
+  <div><p data-t="ab1">Я Амина, живу в Стамбуле. Веду и монтирую Reels для стоматологии и косметолога, а для своего блога делаю ИИ-видео.</p><p data-t="ab2">По образованию я инженер-программист. Работаю на русском, английском и турецком.</p></div>
+</div></section>
+
+<style>
+#contact h2{font-size:clamp(38px,7vw,84px)}
+#contact .lead{font-size:19px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.dark .btn{border-color:var(--paper)}.dark .btn.full{background:var(--accent);border-color:var(--accent);color:#14213D}
+footer{background:var(--ink);color:var(--pale);font-size:14px;padding:0 max(5vw,20px) 32px}
+dialog{border:0;padding:0;margin:auto;background:none;color:var(--paper);max-width:100vw;max-height:100dvh;overflow:visible}
+dialog::backdrop{background:rgba(10,16,32,.94)}
+#pv{height:min(80dvh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;border-radius:12px;background:#000}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 0}
+.bar strong{flex:1;font-size:15px;line-height:1.3;font-weight:600}
+.bar button{width:44px;height:44px;border:1px solid var(--pale);border-radius:50%;background:none;font-size:18px;flex:none}
+#ptw{width:0;min-width:100%}
+</style>
+<section class="band dark" id="contact"><div class="in">
+  <h2 data-t="coH">Обсудим ваш ролик?</h2>
+  <p class="lead" data-t="coP">Пришлите исходники или тему и пример видео, которое вам нравится.</p>
+  <div class="links"><a class="btn full" href="https://t.me/amishidak" target="_blank" rel="noopener">Telegram @amishidak</a><a class="btn" href="https://instagram.com/amishidak" target="_blank" rel="noopener">Instagram @amishidak</a><a class="btn" href="mailto:amishidak05@gmail.com">amishidak05@gmail.com</a></div>
+</div></section>
+</main>
+<footer><div class="in">made by @amishidak</div></footer>
+
+<dialog id="dlg" aria-labelledby="pt"><div id="ptw"><div class="bar"><strong id="pt"></strong><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><button id="close" aria-label="Close">✕</button></div></div><video id="pv" controls playsinline></video></dialog>
+
+<script>
+{
+/* Ролики. Чтобы добавить новый: положите видео в v/, обложку в p/ и скопируйте строку.
+   id, раздел, длина, язык ролика, затем [название, описание] на ru / en / tr */
+const W=[
+['ph','ai','0:48','TR',['pH в уходе за кожей','Два средства по 10%, а действуют по-разному. Шкала pH и сравнение на разделённом экране.'],['pH in skincare','Two 10% products that act differently. A pH scale and a split-screen comparison.'],['Cilt bakımında pH','İkisi de %10, etkileri farklı. pH skalası ve bölünmüş ekranda karşılaştırma.']],
+['implant','ai','0:41','EN',['Как приживается имплант','Макросъёмка, которой не было: кость срастается с резьбой. Сверху шкала по неделям.'],['How an implant heals','Macro footage that never existed: bone growing into the thread, with a week-by-week scale.'],['İmplant nasıl kaynar','Gerçekte çekilmemiş makro görüntü: kemik dişlere tutunuyor. Üstte haftalık skala.']],
+['serums','ai','1:11','EN',['Четыре сыворотки','Мультяшные герои объясняют, какая сыворотка за что отвечает.'],['Four serums','Cartoon characters explain what each serum does.'],['Dört serum','Çizgi karakterler hangi serumun ne işe yaradığını anlatıyor.']],
+['retinol','ai','0:39','TR',['Ретинол изнутри','Путь молекулы от поверхности кожи до клетки.'],['Inside retinol','A molecule travels from the skin surface to the cell.'],['Retinolün içinden','Molekülün cilt yüzeyinden hücreye yolculuğu.']],
+['aligners','ai','0:37','RU',['Как элайнеры двигают зубы','Что происходит вокруг корня, когда надеваешь капу.'],['How aligners move teeth','What happens around the root when the aligner goes on.'],['Şeffaf plak dişi nasıl oynatır','Plak takılınca kökün çevresinde neler oluyor.']],
+['veneer','ai','0:33','',['Установка винира','Вся процедура одним планом, от обработки зуба до полировки.'],['Placing a veneer','The whole procedure in one framing, from preparing the tooth to polishing.'],['Veneer uygulaması','Dişin hazırlanmasından cilaya kadar tüm işlem tek planda.']],
+['prices','re','0:41','RU',['Цены: Германия и Турция','Карточка с ценой выходит, когда врач её называет.'],['Prices: Germany vs Turkey','Each price card appears as the number is spoken.'],['Fiyatlar: Almanya ve Türkiye','Fiyat kartı, rakam söylendiği anda çıkıyor.']],
+['want','re','0:22','RU',['«Хочу» и «делаю»','Слева желание пациента, справа решение. Быстрый ритм на фото.'],['“I want” and “I do”','The patient’s wish on the left, the solution on the right. Fast photo rhythm.'],['“İstiyorum” ve “yapıyorum”','Solda hastanın isteği, sağda çözüm. Fotoğraflarla hızlı ritim.']],
+['rating','re','0:40','TR',['Рейтинг корейских брендов','Бренды по ходу речи встают на свои места в списке.'],['Korean brands, ranked','Brands drop into their place on the list as she talks.'],['Kore markaları sıralaması','Markalar konuşma sırasında listedeki yerine oturuyor.']],
+['myths','re','0:55','RU',['Миф или правда','Интервью с хирургом: вопрос, ответ и вердикт на экране.'],['Myth or truth','A surgeon interview: question, answer and verdict on screen.'],['Efsane mi, gerçek mi','Cerrahla röportaj: soru, cevap ve karar ekranda.']],
+['surgery','re','1:11','RU',['Один день в операционной','Влог с отметками времени и холодным цветом. Лицо пациентки скрыто.'],['A day in the operating room','A vlog with time stamps and a cold grade. The patient’s face is hidden.'],['Ameliyathanede bir gün','Saat etiketli, soğuk renkli vlog. Hastanın yüzü gizli.']],
+['skintype','re','0:34','TR',['Узнай свой тип кожи','Рисованная схема лица закрашивается по ходу объяснения.'],['Find your skin type','A drawn face map fills in as she explains.'],['Cilt tipini öğren','Çizim yüz haritası anlatım boyunca renkleniyor.']],
+['doctors','re','0:34','RU',['Почему нужен не один врач','Экран делится пополам, в конце герой вырезан поверх профиля клиники.'],['Why one doctor isn’t enough','Split screen, then the speaker is cut out over the clinic’s profile.'],['Neden tek doktor yetmez','Bölünmüş ekran, sonda konuşmacı klinik profilinin önünde.']],
+['artist','re','0:13','RU',['Будь художником','Короткий ролик на одной мысли, три сцены из кабинета.'],['Be an artist','A short piece built on one thought, three scenes from the clinic.'],['Sanatçı ol','Tek fikir üzerine kısa bir video, klinikten üç sahne.']]
+];
+const ORDER=['implant','retinol','prices','ph','surgery','serums','want','veneer','rating','doctors','aligners','myths'],SEG=1.4;
+const T={
+en:{name:'Amina Shidakova',nAi:'AI video',nReels:'Reels',nServ:'Services',nCont:'Contact',hero:'I edit Reels for doctors and skincare experts, and make AI videos for brands.',bWork:'See the work',bTg:'Message me on Telegram',aiH:'AI video',aiP:'I show what a camera can’t: a drop passing into the skin, bone growing onto an implant. Tap a video to open it with sound.',reH:'Reels for doctors and experts',reP:'SmileWay dental clinic and skincare specialist Dilya. Talking heads, interviews, rankings and behind-the-scenes footage.',seH:'What I do',s1h:'Reels editing',s1p:'No dead pauses or harsh cuts, word-by-word subtitles, sound and colour.',s2h:'AI video',s2p:'A video from scratch: idea, generated shots, animation and editing. No filming needed.',s3h:'On-screen graphics',s3p:'Price cards, rankings, diagrams and product photos that appear on the right word.',s4h:'Scripts and content plans',s4p:'Topics, opening lines and scripts, if you have nothing to film yet.',abH:'About me',ab1:'I’m Amina and I live in Istanbul. I run and edit Reels for a dental clinic and a skincare specialist, and make AI videos for my own blog.',ab2:'I trained as a computer engineer. I work in Russian, English and Turkish.',coH:'Shall we talk about your video?',coP:'Send me your footage or a topic, plus an example of a video you like.',title:'Amina Shidakova, video editing'},
+tr:{name:'Amina Shidakova',nAi:'Yapay zekâ videoları',nReels:'Reels',nServ:'Hizmetler',nCont:'İletişim',hero:'Doktorlar ve cilt bakım uzmanları için Reels kurguluyor, markalar için yapay zekâ videoları hazırlıyorum.',bWork:'İşlerime bakın',bTg:'Telegram’dan yazın',aiH:'Yapay zekâ videoları',aiP:'Kameranın çekemediğini gösteriyorum: cilde geçen bir damla, implanta tutunan kemik. Videoya dokunun, sesli açılır.',reH:'Doktorlar ve uzmanlar için Reels',reP:'SmileWay diş kliniği ve kozmetolog Dilya. Kameraya konuşma, röportaj, sıralama ve kamera arkası.',seH:'Neler yapıyorum',s1h:'Reels kurgusu',s1p:'Boşluksuz ve yumuşak kesimler, kelime kelime altyazı, ses ve renk.',s2h:'Yapay zekâ videosu',s2p:'Sıfırdan video: fikir, görüntü üretimi, animasyon ve kurgu. Çekim gerekmez.',s3h:'Ekran grafikleri',s3p:'Fiyat kartları, sıralamalar, şemalar ve ürün fotoğrafları. Tam söylendiği anda çıkar.',s4h:'Senaryo ve içerik planı',s4p:'Henüz çekecek bir şeyiniz yoksa konular, giriş cümleleri ve metinler.',abH:'Hakkımda',ab1:'Ben Amina, İstanbul’da yaşıyorum. Bir diş kliniği ve bir kozmetolog için Reels hazırlıyor, kendi blogum için yapay zekâ videoları yapıyorum.',ab2:'Bilgisayar mühendisliği mezunuyum. Rusça, İngilizce ve Türkçe çalışıyorum.',coH:'Videonuzu konuşalım mı?',coP:'Çekimlerinizi ya da konunuzu, bir de beğendiğiniz bir video örneğini gönderin.',title:'Amina Shidakova, video kurgu'}};
+const $=i=>document.getElementById(i),els=[...document.querySelectorAll('[data-t]')];
+T.ru={title:document.title};els.forEach(e=>T.ru[e.dataset.t]=e.textContent);
+let L='ru',cur=0,seg=-1;
+const tx=w=>w[{ru:4,en:5,tr:6}[L]],by=id=>W.find(w=>w[0]===id);
+const card=w=>`<button class="card" data-w="${w[0]}"><div class="pic"><img src="p/${w[0]}.jpg" alt="" width="540" height="960" loading="lazy"><span>${w[2]}${w[3]?' · '+w[3]:''}</span></div><h3>${tx(w)[0]}</h3><p>${tx(w)[1]}</p></button>`;
+const now=()=>$('now').textContent=tx(by(ORDER[Math.max(seg,0)]))[0];
+function lang(l){L=T[l]?l:'en';document.documentElement.lang=L;document.title=T[L].title;els.forEach(e=>e.textContent=T[L][e.dataset.t]);
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  $('gAi').innerHTML=W.filter(w=>w[1]==='ai').map(card).join('');$('gRe').innerHTML=W.filter(w=>w[1]==='re').map(card).join('');
+  [...$('track').querySelectorAll('button')].forEach((b,i)=>b.setAttribute('aria-label',tx(by(ORDER[i]))[0]));now()}
+/* timeline */
+const v=$('reel'),tr=$('track');
+tr.innerHTML=ORDER.map((id,i)=>`<button data-i="${i}" style="background-image:url(p/t-${id}.jpg)"></button>`).join('')+'<i id="head"></i>';
+const segs=[...tr.querySelectorAll('button')];
+function tick(){const t=v.currentTime,n=Math.min(ORDER.length-1,Math.floor(t/SEG+.001));
+  $('head').style.left=Math.min(100,t/(SEG*ORDER.length)*100)+'%';
+  if(n!==seg){seg=n;segs.forEach((b,i)=>b.classList.toggle('on',i===n));now()}}
+const loop=()=>{tick();if(!v.paused)requestAnimationFrame(loop)};
+const icon=()=>$('ico').setAttribute('d',v.paused?'M4 2l12 7-12 7z':'M4 2h4v14H4zM10 2h4v14h-4z');
+v.onplay=()=>{icon();loop()};v.onpause=icon;v.onseeked=tick;
+const go=()=>v.play().catch(()=>{});
+$('play').onclick=()=>v.paused?go():v.pause();
+tr.onclick=e=>{const b=e.target.closest('button');if(b)v.currentTime=b.dataset.i*SEG+.02};
+/* player */
+const d=$('dlg'),pv=$('pv');let was=false;
+function show(i){cur=(i+W.length)%W.length;const w=W[cur];$('pt').textContent=tx(w)[0];pv.poster=`p/${w[0]}.jpg`;pv.src=`v/${w[0]}.mp4`;pv.play().catch(()=>{})}
+document.querySelector('main').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;was=!v.paused;v.pause();d.showModal();show(W.findIndex(w=>w[0]===c.dataset.w))});
+$('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);$('close').onclick=()=>d.close();
+d.onclick=e=>{if(e.target===d)d.close()};
+d.onkeydown=e=>{if(e.target===pv)return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)};
+d.onclose=()=>{pv.pause();pv.removeAttribute('src');pv.load();if(was)go()};
+/* language: link ending (#tr) → saved → browser */
+const fromHash=()=>{const h=location.hash.slice(1);return ['ru','en','tr'].includes(h)?h:''};
+let s='';try{s=localStorage.getItem('lang')||''}catch(e){}
+lang(fromHash()||s||(navigator.language||'en').slice(0,2));
+addEventListener('hashchange',()=>{const h=fromHash();if(h)lang(h)});
+document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>{lang(b.dataset.l);try{localStorage.setItem('lang',L)}catch(e){}});
+tick();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)go();
+}
+</script>
+</body>
+</html>
